@@ -1,74 +1,62 @@
-# Arnav Gupta
+# Hi, I'm Arnav Gupta 👋
 
-Final-year Computer Engineering student at **Thapar Institute of Engineering & Technology (TIET)**, graduating in **2026**.  
-Interested in **backend systems, distributed services, and applied machine learning**.
+Final-year Computer Engineering student at **TIET** (July 2026, CGPA 8.58), currently a **Backend Engineer Intern at Thriwe Consulting**, building Go and Java (Spring Boot) microservices for banking/loyalty platforms serving clients like **HSBC, Emirates NBD, Mashreq, and SCB**.
+
+Seeking full-time **SDE-1 / Backend Engineer** roles.
 
 ---
 
 ## 💼 Experience
 
-**Software Developer Intern — Thriwe (2026–Present)**  
-- Working on **Go-based microservices** for global loyalty and benefits platforms  
-- Building and debugging **REST APIs**  
-- Working with **PostgreSQL, MongoDB, Redis**  
-- Implementing **pagination, request validation, and service integrations**
+**Backend Engineer Intern — Thriwe Consulting** (Jan 2026 – Present)
+- Built Java (Spring Boot) & Go microservices with MongoDB, PostgreSQL, and REST APIs for a loyalty/benefits platform
+- Built an async PDF pipeline (AWS Lambda → SQS → S3 → callback API)
+- Automated bulk membership migrations for 2,000+ users via a Kafka consumer workflow
+- Cut leaderboard API response time ~35% by replacing Parse calls with direct MongoDB queries
+- Resolved 20+ production/staging issues using CloudWatch logs and local repro
 
-**Software Engineer Intern — BRIH IT Pvt. Ltd. (Jan–Jul 2024)**  
-- Backend development using **Node.js and MySQL**  
-- Designed **database schemas, procedures, and triggers**  
-- Built and maintained **REST APIs**
+**Software Engineering Intern — Navitas Partners, LLC** (Jan – Jul 2024, Remote)
+- Built REST APIs with Python, Django REST Framework, and MySQL across 2 production projects
+- Implemented JWT auth and RBAC via DRF serializers
+- Cut median query time ~25% and P95 latency 30% through indexing and ORM tuning
 
 ---
 
 ## 🛠 Tech Stack
 
-**Languages**  
-Python · C/C++ · Go · JavaScript/TypeScript · SQL  
-
-**Backend**  
-Go · Django REST · Flask · Node.js/Express  
-
-**Frontend**  
-React · Angular · HTML · CSS  
-
-**ML / Data**  
-PyTorch · scikit-learn · Transformers · WavLM  
-
-**Databases**  
-MySQL · PostgreSQL · MongoDB · Redis  
-
-**Tools**  
-Git · Docker · VS Code · Linux  
+**Languages:** Go · Java · Python · C++ · SQL
+**Backend:** Spring Boot · REST APIs · Microservices · Kafka · gRPC
+**Databases:** MongoDB · PostgreSQL · Redis · MySQL
+**Cloud & Infra:** AWS (Lambda, SQS, S3, CloudWatch) · Docker · CI/CD
+**Tools:** Git · Linux/Bash · Postman
 
 ---
 
-## 📌 Projects
+## 📌 Featured Projects
 
-**Lensless Crowd Analysis**  
-Privacy-preserving surveillance using **lensless imaging (FZA)** with reconstruction and crowd analytics.  
-https://github.com/arnav0418/lensless_crowd_analysis  
+**[Resume–Job Description Matcher](https://github.com/arnav0418/resume-jd-matcher)** — Python, Streamlit, Sentence Transformers
+Resume-JD match scoring (0–100) via MiniLM embeddings + cosine similarity, with a generative AI gap-analysis module and Streamlit UI.
 
-**Speaker Profiling from Audio**  
-Multi-task deep learning model predicting **age, height, and gender from speech**.  
-https://github.com/Hirdyansh9/sps_speakerProfiling  
+**[Lensless Crowd Analysis (IEEE, AISUMMIT 2025)](https://github.com/arnav0418/lensless_crowd_analysis)** — MATLAB, Python, OpenCV
+Lensless imaging reconstruction pipeline on KITTI (23 sequences, 1K pairs), validated via YOLOv4-Tiny + Deep SORT crowd detection/tracking against standard imagery. 60% throughput gain via parallel I/O.
 
-**Resume ↔ JD Matcher**  
-Tool to compare resumes with job descriptions and identify skill overlap.  
-https://github.com/arnav0418/resume-jd-matcher  
-
-**IoT Monitoring Dashboard**  
-Real-time sensor monitoring using **Flask, Socket.IO and ESP32**.  
-https://github.com/arnav0418/flask-iot-dashboard  
+**[Speaker Profiling Using Speech](https://github.com/Hirdyansh9/sps_speakerProfiling)** *(Collaboration)* — PyTorch, WavLM, Transformers
+Multi-task model predicting speaker age, gender, and height from audio. Compared BiLSTM, Transformer, and WavLM+Conformer architectures — best model hit 99.45% gender accuracy, 7.44 age RMSE, 7.37cm height RMSE.
 
 ---
 
-## 📚 Research
+## 🗂 Other Projects
 
-Working on a paper for **CVIP 2025** on **lensless cameras for surveillance and privacy-preserving crowd monitoring**.
+**[Sales API](https://github.com/arnav0418/sales_api)** — Django REST Framework
+Sales analytics API over CSV data (by region, category, top products, trends).
+
+**[IoT Monitoring Dashboard](https://github.com/arnav0418/flask-iot-dashboard)** — Flask, Socket.IO
+Real-time device monitoring with SQLAlchemy/SQLite, live sensor streaming, and peripheral control.
 
 ---
 
 ## 📬 Contact
 
-Email: **arnavg0418@gmail.com**  
-LinkedIn: https://www.linkedin.com/in/arnavg0418
+- Email: arnavg0418@gmail.com
+- LinkedIn: [linkedin.com/in/arnavg0418](https://www.linkedin.com/in/arnavg0418)
+- GitHub: [github.com/arnav0418](https://github.com/arnav0418)
