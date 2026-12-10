@@ -1,6 +1,6 @@
 # Hi, I'm Arnav Gupta 👋
 
-Final-year Computer Engineering student at **TIET** (July 2026, CGPA 8.58), currently a **Backend Engineer Intern at Thriwe Consulting**, building Go and Java (Spring Boot) microservices for banking/loyalty platforms serving clients like **HSBC, Emirates NBD, Mashreq, and SCB**.
+Computer Engineering graduate from **TIET** (2026, CGPA 8.70), currently a **Software Engineer Intern at Azuga Inc.**, working on customer-facing ELD VisTracks products using Java (Spring Boot) and React. Previously interned at **Thriwe Consulting**, building Go microservices and event-driven workflows for loyalty and benefits platforms.
 
 Seeking full-time **SDE-1 / Backend Engineer** roles.
 
@@ -8,50 +8,54 @@ Seeking full-time **SDE-1 / Backend Engineer** roles.
 
 ## 💼 Experience
 
-**Backend Engineer Intern — Thriwe Consulting** (Jan 2026 – Present)
-- Built Java (Spring Boot) & Go microservices with MongoDB, PostgreSQL, and REST APIs for a loyalty/benefits platform
-- Built an async PDF pipeline (AWS Lambda → SQS → S3 → callback API)
-- Automated bulk membership migrations for 2,000+ users via a Kafka consumer workflow
-- Cut leaderboard API response time ~35% by replacing Parse calls with direct MongoDB queries
-- Resolved 20+ production/staging issues using CloudWatch logs and local repro
+**Software Engineer Intern — Azuga Inc.** (Aug 2026 – Present)
 
-**Software Engineering Intern — Navitas Partners, LLC** (Jan – Jul 2024, Remote)
-- Built REST APIs with Python, Django REST Framework, and MySQL across 2 production projects
-- Implemented JWT auth and RBAC via DRF serializers
-- Cut median query time ~25% and P95 latency 30% through indexing and ORM tuning
+- Working as a Full-Stack Engineer on the ELD VisTracks team, developing features and fixing bugs across customer-facing products using Java (Spring Boot) and React.
+- Implemented a Redis-backed distributed rate limiter for public APIs, enforcing 5 requests per 15 minutes per IP with under 3 ms overhead, validated through load testing.
+- Upgraded backend services from Java 21 to 25, reducing memory usage by 9% and startup time by 15%; upgraded JasperReports, addressing security vulnerabilities and migrating 37 report templates.
+- Developed a reusable pagination solution in React, standardizing table behavior across 37 tables and reducing code duplication by 30%.
+
+**Backend Engineer Intern — Thriwe Consulting** (Jan 2026 – Jul 2026)
+
+- Delivered backend features across Go microservices, building REST APIs and integrating MongoDB, PostgreSQL, and event-driven workflows for a loyalty and benefits platform.
+- Designed an asynchronous PDF generation pipeline, moving resource-intensive processing out of the booking flow and reducing average request latency by 17.6%.
+- Implemented SQS-triggered AWS Lambda processing with S3, ensuring idempotent execution and safe retries.
+- Built a Kafka-based pipeline for 20K+ users, handling ingestion, validation, and updates while reducing manual effort in membership operations.
+
+**Software Engineer Intern — Navitas Partners, LLC** (Jan 2024 – Jul 2024, Part-Time, Remote)
+
+- Developed REST APIs for employee, role, and leave-management modules using Python and Django.
+- Reduced median query response time by 25% and P95 latency by 30% through database indexing and ORM optimization.
 
 ---
 
 ## 🛠 Tech Stack
 
-**Languages:** Go · Java · Python · C++ · SQL
-**Backend:** Spring Boot · REST APIs · Microservices · Kafka · gRPC
-**Databases:** MongoDB · PostgreSQL · Redis · MySQL
-**Cloud & Infra:** AWS (Lambda, SQS, S3, CloudWatch) · Docker · CI/CD
-**Tools:** Git · Linux/Bash · Postman
+**Languages:** C++ · Go · Java · Python · JavaScript · SQL
+
+**Backend & Frameworks:** Spring Boot · Django · REST APIs · Microservices · React · Node.js
+
+**Databases & Messaging:** PostgreSQL · MongoDB · MySQL · Redis · Apache Kafka
+
+**Cloud & Infrastructure:** AWS (Lambda, SQS, S3) · Docker · CI/CD
+
+**Tools:** Git · GitHub Actions · Linux · Bash · Postman
 
 ---
 
 ## 📌 Featured Projects
 
-**[Resume–Job Description Matcher](https://github.com/arnav0418/resume-jd-matcher)** — Python, Streamlit, Sentence Transformers
-Resume-JD match scoring (0–100) via MiniLM embeddings + cosine similarity, with a generative AI gap-analysis module and Streamlit UI.
+**[Ledger-Based Digital Wallet](https://digital-wallet-platform-ten.vercel.app)** — Java, Spring Boot, PostgreSQL, React, Docker
 
-**[Lensless Crowd Analysis (IEEE, AISUMMIT 2025)](https://github.com/arnav0418/lensless_crowd_analysis)** — MATLAB, Python, OpenCV
-Lensless imaging reconstruction pipeline on KITTI (23 sequences, 1K pairs), validated via YOLOv4-Tiny + Deep SORT crowd detection/tracking against standard imagery. 60% throughput gain via parallel I/O.
+Engineered a concurrency-safe digital wallet using a double-entry ledger and PostgreSQL row-level locking to prevent inconsistencies during simultaneous transfers; validated through tests simulating 200 concurrent transfers.
 
-**[Speaker Profiling Using Speech](https://github.com/Hirdyansh9/sps_speakerProfiling)** *(Collaboration)* — PyTorch, WavLM, Transformers
-Multi-task model predicting speaker age, gender, and height from audio. Compared BiLSTM, Transformer, and WavLM+Conformer architectures — best model hit 99.45% gender accuracy, 7.44 age RMSE, 7.37cm height RMSE.
+**[Codebase Assist](https://github-codebase-assistance.vercel.app)** — Python, Tree-sitter, ChromaDB, Ollama, Gemini
 
----
+Developed a RAG-based codebase Q&A platform for natural-language querying of Python repositories, using Tree-sitter chunking, Sentence Transformers, and ChromaDB to deliver context-aware answers with file-and-line citations; optimized memory consumption for free-tier deployment.
 
-## 🗂 Other Projects
+**[Computer Vision Based Crowd Analysis](https://github.com/arnav0418/lensless-crowd-analysis)** — MATLAB, Python, OpenCV
 
-**[Sales API](https://github.com/arnav0418/sales_api)** — Django REST Framework
-Sales analytics API over CSV data (by region, category, top products, trends).
-
-**[IoT Monitoring Dashboard](https://github.com/arnav0418/flask-iot-dashboard)** — Flask, Socket.IO
-Real-time device monitoring with SQLAlchemy/SQLite, live sensor streaming, and peripheral control.
+Built a lensless crowd-analysis pipeline using YOLOv4-Tiny and Deep SORT across 23 KITTI sequences, improving throughput by 60% through parallel I/O; published in IEEE Xplore (2025).
 
 ---
 
